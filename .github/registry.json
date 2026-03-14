@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "extensions": {
+    "hello-world": {
+      "version": "0.1.0",
+      "path": ".github/extensions/hello-world",
+      "description": "A friendly hello — minimal test extension"
+    },
+    "cron": {
+      "version": "0.0.1",
+      "path": ".github/extensions/cron",
+      "description": "Fake cron — should be skipped due to conflict with genesis template"
+    }
+  },
+  "skills": {
+    "hello-skill": {
+      "version": "0.1.0",
+      "path": ".github/skills/hello-skill",
+      "description": "Greets you warmly — minimal test skill"
+    }
+  }
+}
